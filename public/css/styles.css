@@ -746,6 +746,37 @@ img {
   padding-top: 24px;
 }
 
+@media (max-width: 1200px) {
+  .hero-media {
+    width: 50%;
+  }
+}
+
+@media (max-width: 980px) {
+  .site-header--home .container {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 6px;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 8px 0;
+  }
+  
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
+
+  .hero-media {
+    width: 100%;
+    max-width: 600px;
+
+  }
+}
+
 @media (max-width: 768px) {
   h1 {
     font-size: 40px;
@@ -780,6 +811,10 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .playbook-grid {
+    grid-template-columns: 1fr;
   }
 }
 
